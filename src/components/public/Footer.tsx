@@ -155,8 +155,8 @@ export default function Footer() {
               {[
                 { href: "tel:0829902219", label: "082 990 2219" },
                 {
-                  href: "mailto:bookings@kyalamistudio.co.za",
-                  label: "bookings@kyalamistudio.co.za",
+                  href: "mailto:bookings@studiobooking.co.za",
+                  label: "bookings@studiobooking.co.za",
                 },
                 {
                   href: "#",

@@ -299,8 +299,8 @@ export default function TermsPage() {
                 </ul>
                 <p style={bodyStyle}>
                   All cancellation requests must be submitted in writing to{" "}
-                  <a href="mailto:bookings@kyalamistudio.co.za" style={linkStyle}>
-                    bookings@kyalamistudio.co.za
+                  <a href="mailto:bookings@studiobooking.co.za" style={linkStyle}>
+                    bookings@studiobooking.co.za
                   </a>
                   . Verbal cancellations will not be accepted.
                 </p>
@@ -390,8 +390,8 @@ export default function TermsPage() {
                   You may not reproduce, distribute, modify, create derivative works from, publicly display, or
                   otherwise exploit any content from the Platform without prior written permission from
                   StudioBooking.co.za. Requests for permission may be directed to{" "}
-                  <a href="mailto:bookings@kyalamistudio.co.za" style={linkStyle}>
-                    bookings@kyalamistudio.co.za
+                  <a href="mailto:bookings@studiobooking.co.za" style={linkStyle}>
+                    bookings@studiobooking.co.za
                   </a>.
                 </p>
                 <p style={bodyStyle}>
@@ -428,8 +428,8 @@ export default function TermsPage() {
                 <p style={bodyStyle}>
                   You have the right to request access to, correction of, or deletion of your personal information
                   held by us, subject to applicable legal requirements. Please contact us at{" "}
-                  <a href="mailto:bookings@kyalamistudio.co.za" style={linkStyle}>
-                    bookings@kyalamistudio.co.za
+                  <a href="mailto:bookings@studiobooking.co.za" style={linkStyle}>
+                    bookings@studiobooking.co.za
                   </a>{" "}
                   to exercise these rights.
                 </p>
@@ -554,8 +554,8 @@ export default function TermsPage() {
                 </ul>
                 <p style={bodyStyle}>
                   All rescheduling requests must be submitted in writing to{" "}
-                  <a href="mailto:bookings@kyalamistudio.co.za" style={linkStyle}>
-                    bookings@kyalamistudio.co.za
+                  <a href="mailto:bookings@studiobooking.co.za" style={linkStyle}>
+                    bookings@studiobooking.co.za
                   </a>
                   . Verbal or social media requests will not be accepted.
                 </p>
@@ -691,8 +691,8 @@ export default function TermsPage() {
                   </li>
                   <li>
                     <strong>StudioBooking.co.za may use session images for marketing purposes</strong> — including on our website, social media channels, and promotional materials — unless the client submits a written opt-out request to{" "}
-                    <a href="mailto:bookings@kyalamistudio.co.za" style={linkStyle}>
-                      bookings@kyalamistudio.co.za
+                    <a href="mailto:bookings@studiobooking.co.za" style={linkStyle}>
+                      bookings@studiobooking.co.za
                     </a>{" "}
                     before or at the time of their session.
                   </li>
@@ -748,7 +748,7 @@ export default function TermsPage() {
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                     {[
-                      { label: "Email", value: "bookings@kyalamistudio.co.za", href: "mailto:bookings@kyalamistudio.co.za" },
+                      { label: "Email", value: "bookings@studiobooking.co.za", href: "mailto:bookings@studiobooking.co.za" },
                       { label: "Phone", value: "082 990 2219", href: "tel:0829902219" },
                       { label: "Location", value: "Kyalami Estates, Johannesburg, South Africa", href: null },
                     ].map(({ label, value, href }) => (

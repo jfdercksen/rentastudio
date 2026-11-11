@@ -429,7 +429,7 @@ export default function ManageBookingPage() {
 
             <p style={{ fontSize: 13, color: "#8a857a", textAlign: "center", marginTop: 8 }}>
               Questions? Call <strong style={{ color: "#0e0d0b" }}>082 990 2219</strong> or email{" "}
-              <a href="mailto:bookings@kyalamistudio.co.za" style={{ color: "#a87d36" }}>bookings@kyalamistudio.co.za</a>
+              <a href="mailto:bookings@studiobooking.co.za" style={{ color: "#a87d36" }}>bookings@studiobooking.co.za</a>
             </p>
           </>
         )}

@@ -350,10 +350,10 @@ export default async function ConfirmedPage({ searchParams }: PageProps) {
             </a>{" "}
             or{" "}
             <a
-              href="mailto:bookings@kyalamistudio.co.za"
+              href="mailto:bookings@studiobooking.co.za"
               style={{ color: "#a87d36", fontWeight: 500 }}
             >
-              bookings@kyalamistudio.co.za
+              bookings@studiobooking.co.za
             </a>
           </div>
 

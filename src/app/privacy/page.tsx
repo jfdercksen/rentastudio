@@ -346,8 +346,8 @@ export default function PrivacyPage() {
                   }}
                 >
                   To exercise any of these rights, contact us at{" "}
-                  <a href="mailto:bookings@kyalamistudio.co.za" style={{ color: "#2f5f3f", fontWeight: 600 }}>
-                    bookings@kyalamistudio.co.za
+                  <a href="mailto:bookings@studiobooking.co.za" style={{ color: "#2f5f3f", fontWeight: 600 }}>
+                    bookings@studiobooking.co.za
                   </a>
                   . We will respond within a reasonable time and no later than the period required by POPIA.
                 </div>
@@ -454,7 +454,7 @@ export default function PrivacyPage() {
                   </div>
                   <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                     {[
-                      { label: "Email", value: "bookings@kyalamistudio.co.za", href: "mailto:bookings@kyalamistudio.co.za" },
+                      { label: "Email", value: "bookings@studiobooking.co.za", href: "mailto:bookings@studiobooking.co.za" },
                       { label: "Phone", value: "082 990 2219", href: "tel:0829902219" },
                       { label: "Location", value: "Kyalami Estates, Johannesburg, South Africa", href: null },
                     ].map(({ label, value, href }) => (

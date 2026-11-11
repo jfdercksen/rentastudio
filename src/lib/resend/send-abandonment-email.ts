@@ -91,7 +91,7 @@ function buildEmail1(name: string, details: AbandonmentEmailInput["bookingDetail
         </a>
       </div>
       <p style="font-size:13px;color:#8a857a;line-height:1.6;">
-        Questions? Call us on <strong style="color:#0e0d0b;">082 990 2219</strong> or email <a href="mailto:bookings@kyalamistudio.co.za" style="color:#a87d36;">bookings@kyalamistudio.co.za</a>
+        Questions? Call us on <strong style="color:#0e0d0b;">082 990 2219</strong> or email <a href="mailto:bookings@studiobooking.co.za" style="color:#a87d36;">bookings@studiobooking.co.za</a>
       </p>
     </div>
     <div style="background:#f5f0e8;padding:20px 32px;border-top:1px solid #e8e2d6;text-align:center;">
@@ -142,7 +142,7 @@ function buildEmail2(name: string, details: AbandonmentEmailInput["bookingDetail
         </a>
       </div>
       <p style="font-size:13px;color:#8a857a;line-height:1.6;">
-        Need help? Call <strong style="color:#0e0d0b;">082 990 2219</strong> or email <a href="mailto:bookings@kyalamistudio.co.za" style="color:#a87d36;">bookings@kyalamistudio.co.za</a>
+        Need help? Call <strong style="color:#0e0d0b;">082 990 2219</strong> or email <a href="mailto:bookings@studiobooking.co.za" style="color:#a87d36;">bookings@studiobooking.co.za</a>
       </p>
     </div>
     <div style="background:#f5f0e8;padding:20px 32px;border-top:1px solid #e8e2d6;text-align:center;">
@@ -183,7 +183,7 @@ function buildEmail3(name: string, bookingUrl: string): string {
           </tr>
           <tr>
             <td style="padding:6px 16px 6px 0;color:#8a857a;font-family:monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.1em;">Email</td>
-            <td style="padding:6px 0;"><a href="mailto:bookings@kyalamistudio.co.za" style="color:#a87d36;">bookings@kyalamistudio.co.za</a></td>
+            <td style="padding:6px 0;"><a href="mailto:bookings@studiobooking.co.za" style="color:#a87d36;">bookings@studiobooking.co.za</a></td>
           </tr>
           <tr>
             <td style="padding:6px 16px 6px 0;color:#8a857a;font-family:monospace;font-size:11px;text-transform:uppercase;letter-spacing:0.1em;">WhatsApp</td>
@@ -226,7 +226,7 @@ export async function sendAbandonmentEmail(
       html = buildEmail3(input.clientName, input.bookingUrl);
     }
 
-    const fromEmail = process.env.RESEND_FROM_EMAIL ?? "StudioBooking.co.za <bookings@kyalamistudio.co.za>";
+    const fromEmail = process.env.RESEND_FROM_EMAIL ?? "StudioBooking.co.za <bookings@studiobooking.co.za>";
     const { error } = await resend.emails.send({
       from: fromEmail,
       to: input.clientEmail,

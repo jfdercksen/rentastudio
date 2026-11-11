@@ -96,7 +96,7 @@ export async function sendConfirmationEmail(
 
       <p style="font-size:13px;color:#8a857a;line-height:1.6;">
         Please bring your original ID on arrival. The full address will be shared via WhatsApp before your session.<br><br>
-        Questions? Call us on <strong style="color:#0e0d0b;">082 990 2219</strong> or email <a href="mailto:bookings@kyalamistudio.co.za" style="color:#a87d36;">bookings@kyalamistudio.co.za</a>
+        Questions? Call us on <strong style="color:#0e0d0b;">082 990 2219</strong> or email <a href="mailto:bookings@studiobooking.co.za" style="color:#a87d36;">bookings@studiobooking.co.za</a>
       </p>
     </div>
 
@@ -109,7 +109,7 @@ export async function sendConfirmationEmail(
 </body>
 </html>`;
 
-    const fromEmail = process.env.RESEND_FROM_EMAIL ?? "StudioBooking.co.za <bookings@kyalamistudio.co.za>";
+    const fromEmail = process.env.RESEND_FROM_EMAIL ?? "StudioBooking.co.za <bookings@studiobooking.co.za>";
     const { error } = await resend.emails.send({
       from: fromEmail,
       to: input.clientEmail,
