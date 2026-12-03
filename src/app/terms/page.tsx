@@ -284,16 +284,16 @@ export default function TermsPage() {
                 </p>
                 <ul style={listStyle}>
                   <li>
-                    <strong>Cancellations made more than 24 hours before your booking</strong> may qualify for a
-                    full refund or a booking credit, at the discretion of StudioBooking.co.za.
+                    <strong>Cancellations or rescheduling requests made more than 48 hours before your booking</strong> qualify
+                    for a free reschedule to any available future slot, subject to studio availability.
                   </li>
                   <li>
-                    <strong>Late cancellations</strong> (within 24 hours of the booking) may result in partial or
-                    full forfeiture of the session fee. The refundable deposit will be returned regardless of
-                    cancellation timing.
+                    <strong>Cancellations made within 48 hours of your booking</strong> incur a 50% cancellation fee.
+                    The remaining 50% may be credited towards a future booking, valid for 60 days from your original
+                    booking date. The refundable deposit will be returned regardless of cancellation timing.
                   </li>
                   <li>
-                    <strong>No-shows</strong> are generally non-refundable. If you are unable to attend, please
+                    <strong>No-shows</strong> are non-refundable. If you are unable to attend, please
                     contact us as early as possible to discuss your options.
                   </li>
                 </ul>
@@ -540,10 +540,10 @@ export default function TermsPage() {
                 </p>
                 <ul style={listStyle}>
                   <li>
-                    <strong>Rescheduling is permitted</strong> up to <strong>7 working days (Monday–Friday)</strong> before your booking date, subject to studio availability.
+                    <strong>Rescheduling is free</strong> when requested more than <strong>48 hours</strong> before your booking date, subject to studio availability.
                   </li>
                   <li>
-                    <strong>Changes requested within 7 working days</strong> of the booking may incur an administrative or rescheduling fee.
+                    <strong>Changes requested within 48 hours</strong> of the booking incur a 50% cancellation fee. The remaining 50% may be credited towards a future booking, valid for 60 days.
                   </li>
                   <li>
                     <strong>Same-day rescheduling is not permitted</strong> under any circumstances.
